@@ -1,0 +1,15 @@
+# dark theme (default)
+[theme]
+base = "dark"
+primaryColor = "#2a9d8f"
+backgroundColor = "#0f172a"
+secondaryBackgroundColor = "#1e293b"
+textColor = "#e2e8f0"
+
+# light theme: delete the block above and use this one instead
+# [theme]
+# base = "light"
+# primaryColor = "#2a9d8f"
+# backgroundColor = "#f4faf8"
+# secondaryBackgroundColor = "#e0f0ec"
+# textColor = "#1d3557"

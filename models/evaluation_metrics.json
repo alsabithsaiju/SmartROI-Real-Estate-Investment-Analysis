@@ -1,0 +1,10 @@
+{
+    "MAE": 17386.105702054796,
+    "RMSE": 28495.231221591148,
+    "R2": 0.8941403298322416,
+    "Baseline_MAE": 59568.25,
+    "Training_rows": 1168,
+    "Testing_rows": 292,
+    "Input_feature_count": 79,
+    "Target_column": "SalePrice"
+}
