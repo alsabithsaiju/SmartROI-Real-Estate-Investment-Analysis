@@ -24,6 +24,28 @@ The system uses **Random Forest Regression** to predict residential property pri
 - **Investment Recommendation:** Provides an estimated investment outcome based on the calculated ROI.
 - **Interactive Dashboard:** Presents property information, predictions, and financial results through a Streamlit interface.
 
+## 📸 Application Screenshots
+
+### 1. Main Dashboard
+The main interface of SmartROI, providing an overview of the real estate investment decision system.
+
+![SmartROI Dashboard](assets/dashboard.png)
+
+### 2. Renovation Simulation
+Allows users to explore property quality improvements and simulate their potential impact on estimated property value.
+
+![Renovation Simulation](assets/renovation.png)
+
+### 3. Property Price Prediction
+Displays the predicted residential property value based on the selected property characteristics.
+
+![Property Price Prediction](assets/prediction.png)
+
+### 4. Data Visualization and Analysis
+Visualizes property-related data and model insights to support better understanding of housing characteristics and investment scenarios.
+
+![SmartROI Graph](assets/graph.png)
+
 ## ⚙️ Project Workflow
 
 1. **Data Collection:** Loads the Ames Housing dataset containing historical residential property information.
